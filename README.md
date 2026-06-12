@@ -34,4 +34,3 @@ As an International Business student, I wanted to combine my study abroad experi
 * Include social media and consumer trend analysis
 * Expand cost-of-living datasets
 * Add interactive filters and visualizations
-

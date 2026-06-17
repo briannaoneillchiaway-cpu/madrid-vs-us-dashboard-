@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 
-st.title("Madrid vs U.S. Lifestyle & Consumer Spending Dashboard 🌍")
+st.title("Madrid vs U.S. Consumer Spending & Lifestyle Dashboard 🌍")
 
 st.header("Cost of Living Example")
 

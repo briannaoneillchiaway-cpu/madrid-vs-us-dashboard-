@@ -10,7 +10,31 @@ The dashboard was inspired by my study abroad experience in Madrid and explores 
 * Transportation expenses
 * Food and beverage spending
 * Consumer lifestyle patterns
+## Dashboard Preview
 
+### Dashboard Overview
+
+![Dashboard Overview](images/dashboard-overview.png)
+
+### Cost Comparison Chart
+
+![Cost Comparison](images/cost-chart.png)
+
+### Housing Cost Comparison
+
+![Housing Comparison](images/housing-chart.png)
+
+### Transportation Cost Comparison
+
+![Transportation Comparison](images/transport-chart.png)
+
+### Key Findings
+
+![Key Findings](images/findings.png)
+
+### Consumer Behavior & Study Abroad Perspective
+
+![Consumer Behavior](images/behaviors-perspective.png)
 ## Tools Used
 
 * Python
